@@ -4,6 +4,7 @@ import logging
 import os
 
 import requests
+
 from deerflow.agents.rumor_agent.state import RumorState, extract_user_text
 
 logger = logging.getLogger(__name__)
